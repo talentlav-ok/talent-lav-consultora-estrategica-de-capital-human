@@ -1,0 +1,2 @@
+# talent-lav-consultora-estrategica-de-capital-human
+Sitio web oficial para Talent LAV, consultora de recursos humanos y talento fundada por tres socias especializadas en gestión de talento, legales, comunicación y comportamiento organizacional. Inspirado en el manual de identidad con su paleta audaz y estructurada: vino tinto profundo (#4f0d28), magenta/fucsia enérgico (#c91e63), mandarina (#f36c21)
